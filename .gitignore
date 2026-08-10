@@ -1,0 +1,7 @@
+.env
+venv/
+__pycache__/
+*.pyc
+google_auth/credentials.json
+google_auth/token.json
+mcp_server/chroma_store/

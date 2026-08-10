@@ -1,0 +1,55 @@
+FAST National University of Computer and Emerging Sciences (FAST-NUCES) is one
+of Pakistan's leading private research universities, established in 1980 and
+formally chartered in 2000. It has campuses in Karachi, Lahore, Islamabad,
+Peshawar, and Chiniot-Faisalabad.
+
+PROGRAMS OFFERED
+FAST-NUCES offers undergraduate and graduate programs primarily in technology
+and business fields, including Computer Science, Artificial Intelligence,
+Software Engineering, Electrical Engineering, Data Science, and Business
+Administration (BBA/MBA). The Lahore campus is particularly known for its
+strong Computer Science and AI programs, producing graduates who go on to
+work at top local and international tech companies.
+
+ADMISSIONS
+Admission to FAST-NUCES is competitive and merit-based, primarily determined
+through the university's own NU Entry Test (NAT), combined with academic
+performance in FSc/A-Levels or equivalent. The university does not typically
+rely on other standardized university-specific entry tests used by some other
+Pakistani universities.
+
+CAMPUS LIFE
+FAST-NUCES has an active student society culture, with technical societies
+(like ACM, Google Developer Student Clubs chapters), business societies, and
+cultural/sports societies organizing events throughout the year. Major annual
+events include technical competitions, hackathons, sports galas, and cultural
+festivals organized by student societies. The university also runs an active
+Teaching Assistant (TA) program, where senior students support faculty in labs
+and tutorials for undergraduate courses.
+
+WHAT SETS FAST-NUCES APART FROM OTHER PAKISTANI UNIVERSITIES
+- Strong industry connection: FAST has close ties with Pakistan's tech
+  industry, and many students secure internships and jobs at software houses,
+  startups, and multinational tech companies before or immediately after
+  graduation.
+- Rigorous CS/AI curriculum: Compared to many general universities, FAST's
+  Computer Science and AI programs are considered more technically rigorous,
+  with a strong emphasis on programming, mathematics, and systems-level
+  understanding.
+- Merit-based, no donation-seat culture: Admissions are strictly based on
+  entry test and academic merit, unlike some private universities where seats
+  can be secured through other means.
+- Multiple campuses, shared standard: Unlike many universities that operate
+  from a single city, FAST maintains multiple campuses across Pakistan while
+  trying to maintain a consistent academic standard across all of them.
+- Focus on emerging technologies: True to its name ("Emerging Sciences"), FAST
+  has been relatively quick to introduce AI, Data Science, and other emerging
+  tech-focused programs and coursework compared to more traditional
+  universities.
+
+STUDENT EXPERIENCE
+Students often describe the coursework as demanding, particularly in the
+early semesters of CS/AI programs, with a heavy focus on programming
+fundamentals, data structures, algorithms, and mathematics. The grading is
+typically relative/curve-based in many courses, which creates a competitive
+academic environment among peers.
